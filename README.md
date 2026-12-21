@@ -12,7 +12,7 @@
 
 <br>
 
-<img src="./assets/id-dashboard.svg?v=1" alt="ID card: Pushpak Sarode, B.Tech AI and ML, batch 2025 to 2029. 13 public repositories and 99 contributions in the last 12 months, checked on 21 December 2026." width="100%">
+<img src="./assets/id-dashboard.svg?v=2" alt="ID card: Pushpak Sarode, B.Tech AI and ML, batch 2025 to 2029. 14 public repositories and 99 contributions in the last 12 months, checked on 21 December 2026." width="100%">
 
 </div>
 
@@ -25,6 +25,22 @@
 | **[Rush4Rush](https://rush4rush.com)** | Registration, QR tickets and check-in for a 2-day college fest with 21 clubs and 20 events. | Next.js, TypeScript, Supabase |
 | **[Hand Gesture Car Racing](https://github.com/PUSHPAKSARODE07/Hand-Gesture-Car-Racing-main)** | A browser racing game you steer with two hands and a webcam. | MediaPipe, PixiJS, Node.js |
 | **[Zoom Attendance Bot](https://github.com/PUSHPAKSARODE07/zoom-video-attendance-bot-)** | Joins a Zoom meeting, tracks how long each camera stays on, and writes the attendance report. | Python, Zoom Meeting SDK, Docker |
+
+### More projects
+
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| **[Learning Platform](https://github.com/UAI-FOUNDRY/learning-platform)** | Online courses for learners, instructors and institutes, built as a team. I added the flow where people request instructor access and an admin approves it. | React, FastAPI, PostgreSQL |
+| **[Finshield AI](https://github.com/PUSHPAKSARODE07/Fineshild-ai-)** | Checks bank statements for unusual transactions and signs of financial distress, then gives an overall risk score. | Python, FastAPI, pandas |
+| **[BookMySeat](https://github.com/PUSHPAKSARODE07/book-my-seat)** | Movie ticket booking. Seats are held while you pay, released if the payment expires, and confirmed by email. | Django, PostgreSQL, Stripe |
+| **[Ride Booking App](https://github.com/PUSHPAKSARODE07/ride-booking-app)** | Riders request a trip and see the fare; drivers accept it and share their location live. | React, Node.js, MongoDB, Socket.IO |
+| **[Daily Digest Bot](https://github.com/PUSHPAKSARODE07/automation-pipline)** | Sends the weather and top tech stories to Telegram at 7 AM every day, after its tests pass. | Python, GitHub Actions |
+| **[Wandertrails](https://github.com/PUSHPAKSARODE07/TRAVEL-GUIDE)** | Travel planner with AI itineraries, budget estimates and a chatbot. | Next.js, TypeScript, Supabase, Gemini |
+| **[Jharkhand Explorer](https://github.com/PUSHPAKSARODE07/Jharkhand-TOURISM)** | Tourism guide to Jharkhand with an AI trip planner and a chatbot for visitors' questions. | Next.js, TypeScript, Genkit |
+| **Alumni Portal** | Alumni directory, news feed and network map, with AI help for writing posts and suggesting connections. | Next.js, TypeScript, Genkit |
+| **[Food Guide](https://github.com/PUSHPAKSARODE07/food-guide)** | Find restaurants by city and cuisine, or ask the chatbot. | Next.js, TypeScript, Gemini |
+| **[Lunarys](https://github.com/PUSHPAKSARODE07/midnight-owl)** | An anonymous space for sharing thoughts that only opens from midnight to 5 AM. | JavaScript, Node.js, MongoDB |
+| **[Scroll-Driven Hero](https://github.com/PUSHPAKSARODE07/Scroll-Driven-Hero-Section-Animation)** | A landing section where a car moves as you scroll. | JavaScript, GSAP |
 
 ## Experience
 
