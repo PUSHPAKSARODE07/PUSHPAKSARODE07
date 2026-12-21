@@ -1,18 +1,30 @@
 <div align="center">
 
-<img src="./assets/hero.svg?v=1" alt="Pushpak Sarode. Full-stack developer, AI and ML student, computer vision builder and QA tester at Universal AI University, Karjat, India." width="100%">
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/hero-mobile.svg?v=3">
+  <img src="./assets/hero.svg?v=3" alt="Pushpak Sarode. Full-stack developer, AI and ML student, computer vision builder and QA tester at Universal AI University, Karjat, India." width="100%">
+</picture>
 
 <br>
 
-<img src="./assets/about-life.svg?v=1" alt="What I do: full-stack apps, desktop and mobile, computer vision, testing before release. What I'm into: computer vision, fintech and automation." width="100%">
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/about-life-mobile.svg?v=3">
+  <img src="./assets/about-life.svg?v=3" alt="What I do: full-stack apps, desktop and mobile, computer vision, testing before release. What I'm into: computer vision, fintech and automation." width="100%">
+</picture>
 
 <br>
 
-<img src="./assets/stack.svg?v=1" alt="My stack: Python, TypeScript, JavaScript, Rust, C/C++, SQL, R, React, Next.js, Flutter, FastAPI, Django, Flask, Node.js, Tauri, PostgreSQL, Supabase, Redis, MediaPipe, scikit-learn, Docker, GitHub Actions, Playwright and more." width="100%">
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/stack-mobile.svg?v=3">
+  <img src="./assets/stack.svg?v=3" alt="My stack: Python, TypeScript, JavaScript, Rust, C/C++, SQL, R, React, Next.js, Flutter, FastAPI, Django, Flask, Node.js, Tauri, PostgreSQL, Supabase, Redis, MediaPipe, scikit-learn, Docker, GitHub Actions, Playwright and more." width="100%">
+</picture>
 
 <br>
 
-<img src="./assets/id-dashboard.svg?v=2" alt="ID card: Pushpak Sarode, B.Tech AI and ML, batch 2025 to 2029. 14 public repositories and 99 contributions in the last 12 months, checked on 21 December 2026." width="100%">
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/id-dashboard-mobile.svg?v=3">
+  <img src="./assets/id-dashboard.svg?v=3" alt="ID card: Pushpak Sarode, B.Tech AI and ML, batch 2025 to 2029. 14 public repositories and 99 contributions in the last 12 months, checked on 21 December 2026." width="100%">
+</picture>
 
 </div>
 
@@ -55,10 +67,15 @@
 
 <br>
 
-<img src="./assets/connect.svg?v=1" alt="Let's connect. I'm looking for an internship where I can own real problems." width="100%">
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/connect-mobile.svg?v=3">
+  <img src="./assets/connect.svg?v=3" alt="Let's connect. I'm looking for an internship where I can own real problems. Email: pushpaksarode2007@gmail.com" width="100%">
+</picture>
 
-<br><br>
+<br>
 
-**[GitHub](https://github.com/PUSHPAKSARODE07)** &nbsp;•&nbsp; **[LinkedIn](https://www.linkedin.com/in/pushpak-sarode-8a181936a)** &nbsp;•&nbsp; **[Email](mailto:pushpaksarode2007@gmail.com)**
+<a href="https://github.com/PUSHPAKSARODE07"><img src="./assets/btn-github.svg?v=3" alt="GitHub" width="32%"></a>
+<a href="https://www.linkedin.com/in/pushpak-sarode-8a181936a"><img src="./assets/btn-linkedin.svg?v=3" alt="LinkedIn" width="32%"></a>
+<a href="mailto:pushpaksarode2007@gmail.com"><img src="./assets/btn-email.svg?v=3" alt="Email" width="32%"></a>
 
 </div>
