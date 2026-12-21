@@ -7,8 +7,9 @@
 
 <br>
 
-<a href="https://www.linkedin.com/in/pushpak-sarode-8a181936a"><img src="./assets/btn-linkedin.svg?v=4" alt="LinkedIn" width="140"></a>
-<a href="mailto:pushpaksarode2007@gmail.com"><img src="./assets/btn-email.svg?v=4" alt="Email" width="140"></a>
+<a href="https://github.com/PUSHPAKSARODE07/PUSHPAKSARODE07/blob/main/Pushpak_Sarode_Resume.pdf"><picture><source media="(max-width: 640px)" srcset="./assets/btn-resume-mobile.svg?v=5"><img src="./assets/btn-resume.svg?v=5" alt="Résumé (PDF)"></picture></a>
+<a href="https://www.linkedin.com/in/pushpak-sarode-8a181936a"><picture><source media="(max-width: 640px)" srcset="./assets/btn-linkedin-mobile.svg?v=5"><img src="./assets/btn-linkedin.svg?v=5" alt="LinkedIn"></picture></a>
+<a href="mailto:pushpaksarode2007@gmail.com"><picture><source media="(max-width: 640px)" srcset="./assets/btn-email-mobile.svg?v=5"><img src="./assets/btn-email.svg?v=5" alt="Email"></picture></a>
 
 </div>
 
@@ -52,6 +53,8 @@
 
 **Hackathons:** Honourable Mention at IVY Hackathon. Also competed at Smart India Hackathon, AI for Bharat and HackFest.
 
+**Certifications:** edX, Deloitte, IBM and Google Cloud.
+
 ## About me
 
 <div align="center">
@@ -84,7 +87,8 @@
 
 <br>
 
-<a href="https://www.linkedin.com/in/pushpak-sarode-8a181936a"><img src="./assets/btn-linkedin.svg?v=4" alt="LinkedIn" width="140"></a>
-<a href="mailto:pushpaksarode2007@gmail.com"><img src="./assets/btn-email.svg?v=4" alt="Email" width="140"></a>
+<a href="https://github.com/PUSHPAKSARODE07/PUSHPAKSARODE07/blob/main/Pushpak_Sarode_Resume.pdf"><picture><source media="(max-width: 640px)" srcset="./assets/btn-resume-mobile.svg?v=5"><img src="./assets/btn-resume.svg?v=5" alt="Résumé (PDF)"></picture></a>
+<a href="https://www.linkedin.com/in/pushpak-sarode-8a181936a"><picture><source media="(max-width: 640px)" srcset="./assets/btn-linkedin-mobile.svg?v=5"><img src="./assets/btn-linkedin.svg?v=5" alt="LinkedIn"></picture></a>
+<a href="mailto:pushpaksarode2007@gmail.com"><picture><source media="(max-width: 640px)" srcset="./assets/btn-email-mobile.svg?v=5"><img src="./assets/btn-email.svg?v=5" alt="Email"></picture></a>
 
 </div>
